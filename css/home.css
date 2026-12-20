@@ -1,0 +1,456 @@
+/* ==========================
+   HOME PAGE - SAKHTDAN
+========================== */
+
+:root {
+  --purple: #30204f;
+  --purple-light: #eee9f5;
+  --gold: #c9a64b;
+  --text: #282432;
+}
+
+/* بنر اصلی */
+
+.hero-banner {
+  margin-top: 8px;
+  margin-bottom: 48px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 20px;
+  position: relative;
+}
+
+.hero-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.hero-banner-btn {
+  position: absolute;
+  top: 82%;
+  right: 5%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 42px;
+  min-width: 190px;
+  background: transparent;
+  border: 1.5px solid #e9b832;
+  border-radius: 30px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.hero-banner-btn i {
+  color: #e9b832;
+  font-size: 16px;
+}
+
+.hero-banner-btn:hover {
+  background: #e9b832;
+  color: #3b174d;
+}
+
+.hero-banner-btn:hover i {
+  color: #3b174d;
+}
+
+/* عنوان اصلی */
+
+.main-search-section {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding-bottom: 55px;
+}
+
+.main-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.main-heading h1 {
+  color: #4e175b;
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.main-heading p {
+  color: #77717f;
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 17px;
+}
+
+.heading-line {
+  display: block;
+  width: 65px;
+  height: 4px;
+  background: #f5c400;
+  margin: -7px auto 0;
+  border-radius: 10px;
+}
+
+/* نوار جستجوی اصلی */
+
+.main-search-section {
+  max-width: 1170px;
+  width: calc(100% - 24px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  min-height: 72px;
+  background: #fff;
+  border: 1px solid #eee8f2;
+  border-radius: 50px;
+  box-shadow: 0 8px 26px rgba(155, 89, 182, 0.22);
+}
+
+/* ورودی جستجو */
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 17px;
+  padding: 12px;
+  color: #333;
+}
+
+.search-input input::placeholder {
+  color: #77717f;
+}
+
+/* موقعیت مکانی */
+
+.location-select {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  color: #3b174d;
+  white-space: nowrap;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.location-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.3px #531963;
+}
+
+.location-select i {
+  font-size: 20px;
+}
+
+.location-select select {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #29232d;
+  cursor: pointer;
+}
+
+/* دکمه‌های مشترک */
+
+.ai-button,
+.filter-button,
+.search-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* دکمه AI */
+
+.ai-button {
+  background: #f7ecfa;
+  color: #6c1c78;
+  padding: 13px 20px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  gap: 8px;
+  margin: 0;
+}
+
+.ai-button i {
+  font-size: 18px;
+}
+
+/* دکمه فیلتر و ذره‌بین */
+
+.filter-button,
+.search-button {
+  position: relative;
+  width: 58px;
+  height: 50px;
+  min-width: 58px;
+  border-radius: 50px;
+}
+
+/* فیلتر */
+
+.filter-button {
+  background: #f7ecfa;
+  color: #6c1c78;
+  font-size: 20px;
+}
+
+/* ذره‌بین */
+
+.search-button {
+  background: #f5c400;
+  color: #111;
+  font-size: 21px;
+}
+
+/* جداکننده‌ها */
+
+.location-select::before,
+.filter-button::before,
+.search-button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -6px;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 20px;
+  background: #ded8e3;
+  pointer-events: none;
+}
+
+/* هاور */
+
+.filter-button:hover {
+  background: #eedcf4;
+}
+
+.search-button:hover {
+  background: #e9b900;
+}
+
+.ai-button:hover {
+  background: #eedcf4;
+}
+
+/* بخش دسته‌بندی‌ها */
+
+.categories-section {
+  padding-top: 25px;
+  padding-bottom: 65px;
+  direction: rtl;
+}
+
+/* عنوان دسته‌بندی */
+
+.categories-heading {
+  text-align: right;
+  margin-bottom: 28px;
+}
+
+.categories-heading h2 {
+  font-size: 32px;
+  font-weight: 900;
+  color: #4e175b;
+  margin-bottom: 9px;
+}
+
+.categories-heading p {
+  color: #77717f;
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+/* کارت‌های دسته‌بندی */
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 13px;
+  direction: rtl;
+}
+
+.category-card {
+  min-height: 128px;
+  background: linear-gradient(145deg, #ffffff 15%, #fcf8ff 55%, #f7effb 100%);
+  border: 1px solid #eee5f2;
+  box-shadow:
+    0 4px 12px rgba(166, 112, 195, 0.1),
+    0 2px 10px rgba(220, 190, 240, 0.12);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  color: #6d1b79;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* آیکون‌ها */
+
+.category-card i {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 29px;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.8px #6d1b79;
+  flex-shrink: 0;
+}
+
+/* نوشته‌ها */
+
+.category-card span {
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 700;
+  color: #5d1c6d;
+}
+
+/* کارت اول سمت راست */
+
+.category-card:first-child {
+  background: linear-gradient(145deg, #fbf5ff 0%, #f5e8fc 55%, #ead5f5 100%);
+  border-color: #e8d2f0;
+  box-shadow:
+    0 5px 15px rgba(153, 91, 190, 0.16),
+    0 2px 12px rgba(218, 174, 239, 0.2);
+}
+
+/* افکت هاور */
+
+.category-card:hover {
+  transform: translateY(-4px);
+  border-color: #b98acb;
+  box-shadow: 0 7px 18px rgba(100, 45, 125, 0.12);
+  color: #3b174d;
+}
+
+/* حامیان ساختمان */
+
+.sponsors-section {
+  padding-top: 15px;
+  padding-bottom: 55px;
+}
+
+.sponsors-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 25px;
+}
+
+.sponsors-heading h2 {
+  color: #4e175b;
+  font-size: 26px;
+  font-weight: 900;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.sponsors-heading span {
+  width: 45px;
+  height: 4px;
+  background: #e9b832;
+  border-radius: 5px;
+}
+
+.sponsors-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -20px;
+}
+
+.sponsors-image img {
+  display: block;
+  width: 90%;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+/* واکنش‌گرایی */
+
+@media (max-width: 992px) {
+  .categories-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .main-search-section {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-banner {
+    margin-top: 12px;
+    margin-bottom: 30px;
+  }
+
+  .main-heading h1 {
+    font-size: 21px;
+  }
+
+  .search-bar {
+    flex-wrap: wrap;
+  }
+
+  .search-input {
+    flex-basis: 100%;
+  }
+
+  .location-select {
+    flex: 1;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .category-card {
+    min-height: 110px;
+  }
+
+  .sponsors-heading h2 {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>داشبورد تأمین‌کننده | ساخت‌دان</title>
+
+    <!-- Bootstrap 5 RTL -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Vazirmatn -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+    />
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="../css/supplier-dashboard.css" />
+  </head>
+
+  <body>
+    <div class="dashboard-wrapper">
+
+      <!-- هدر تمام‌عرض -->
+      <header class="top-header">
+
+        <div class="user-info">
+          <div class="user-avatar">
+            <i class="bi bi-building"></i>
+          </div>
+
+          <div class="user-details">
+            <strong>کارخانه سیمان ساوه</strong>
+            <span>
+              <i class="bi bi-chevron-down"></i>
+              تأمین‌کننده
+            </span>
+          </div>
+        </div>
+
+        <div class="header-divider"></div>
+
+        <div class="header-actions">
+
+            <button class="header-icon" aria-label="پیام‌ها">
+            <i class="bi bi-chat-square-dots"></i>
+          </button>
+
+
+          <button class="header-icon" aria-label="اعلان‌ها">
+            <i class="bi bi-bell"></i>
+            <span class="notification-dot"></span>
+          </button>
+
+        </div>
+
+        <a href="#" class="brand">
+          
+
+          <div class="brand-symbol">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M50 4 L95 30 V80 L78 91 V40 L50 24 L22 40 V91 L5 80 V30 Z"
+                fill="#4b0870"
+              />
+              <path
+                d="M22 65 L50 47 L78 65 V91 L50 73 L22 91 Z"
+                fill="#f9ae00"
+              />
+            </svg>
+          </div>
+
+          <div class="brand-text">
+            <h2>ساختدان</h2>
+            <span>SAKHTDAN</span>
+          </div>
+
+        </a>
+
+      </header>
+
+      <!-- بدنه داشبورد: سایدبار و محتوای اصلی -->
+      <div class="dashboard-body">
+
+        <!-- محتوای اصلی -->
+        <main class="main-content">
+
+          <!-- عنوان داشبورد -->
+          <section class="dashboard-heading">
+            <div>
+              <h1>
+                <i class="bi bi-shop"></i>
+                داشبورد تأمین‌کننده
+              </h1>
+
+              <p>مدیریت استعلام، پاسخ و پروفایل در ساخت‌دان در مجموعه شما</p>
+            </div>
+          </section>
+
+          <!-- آمار -->
+          <section class="stats-grid">
+
+            <div class="stat-card stat-purple">
+              <div class="stat-icon">
+                <i class="bi bi-eye"></i>
+              </div>
+
+              <div class="stat-info">
+                <h3>۳,۲۴۰</h3>
+                <p>بازدید پروفایل</p>
+                <small>۳۰ روز اخیر</small>
+              </div>
+            </div>
+
+            <div class="stat-card stat-yellow">
+              <div class="stat-icon">
+                <i class="bi bi-envelope"></i>
+              </div>
+
+              <div class="stat-info">
+                <h3>۲۱</h3>
+                <p>استعلام دریافتی</p>
+              </div>
+            </div>
+
+            <div class="stat-card stat-lavender">
+              <div class="stat-icon">
+                <i class="bi bi-send"></i>
+              </div>
+
+              <div class="stat-info">
+                <h3>۱۸</h3>
+                <p>پاسخ ارسال‌شده</p>
+              </div>
+            </div>
+
+            <div class="stat-card stat-green">
+              <div class="stat-icon">
+                <i class="bi bi-check-circle"></i>
+              </div>
+
+              <div class="stat-info">
+                <h3>۹۴٪</h3>
+                <p>نرخ پاسخ‌گویی</p>
+              </div>
+            </div>
+
+          </section>
+
+          <!-- آخرین استعلام‌ها -->
+          <section class="inquiries-card">
+
+            <div class="section-header">
+              <h2>
+                <i class="bi bi-layers"></i>
+                آخرین استعلام‌های دریافتی
+              </h2>
+
+              <a href="#">
+                مشاهده همه استعلام‌ها
+                <i class="bi bi-arrow-left"></i>
+              </a>
+            </div>
+
+            <!-- استعلام اول -->
+            <div class="inquiry-item">
+              <div class="product-image product-cement">
+                <i class="bi bi-box-seam"></i>
+              </div>
+
+              <div class="inquiry-info">
+                <h3>خرید سیمان تیپ ۲</h3>
+
+                <div class="inquiry-meta">
+                  <span>مقدار: ۵۰ تن</span>
+                  <span>کرمان</span>
+                  <span>ارسال: امروز</span>
+                </div>
+              </div>
+
+              <span class="status-badge status-new">
+                <i class="bi bi-circle-fill"></i>
+                جدید
+              </span>
+
+              <a href="#" class="inquiry-button primary-button">
+                ثبت پاسخ
+                <i class="bi bi-chevron-left"></i>
+              </a>
+            </div>
+
+            <!-- استعلام دوم -->
+            <div class="inquiry-item">
+              <div class="product-image product-steel">
+                <i class="bi bi-box-seam"></i>
+              </div>
+
+              <div class="inquiry-info">
+                <h3>میلگرد ۱۶</h3>
+
+                <div class="inquiry-meta">
+                  <span>مقدار: ۲۰ تن</span>
+                  <span>سیرجان</span>
+                  <span>ارسال: دیروز</span>
+                </div>
+              </div>
+
+              <span class="status-badge status-pending">
+                در انتظار پاسخ
+              </span>
+
+              <a href="#" class="inquiry-button outline-button">
+                مشاهده و پاسخ
+                <i class="bi bi-chevron-left"></i>
+              </a>
+            </div>
+
+            <!-- استعلام سوم -->
+            <div class="inquiry-item">
+              <div class="product-image product-tile">
+                <i class="bi bi-box-seam"></i>
+              </div>
+
+              <div class="inquiry-info">
+                <h3>کاشی سرامیک</h3>
+
+                <div class="inquiry-meta">
+                  <span>مقدار: ۸۰۰ مترمربع</span>
+                  <span>کرمان</span>
+                  <span>ارسال: ۵ روز پیش</span>
+                </div>
+              </div>
+
+              <span class="status-badge status-answered">
+                <i class="bi bi-check-lg"></i>
+                پاسخ داده شده
+              </span>
+
+              <a href="#" class="inquiry-button outline-button">
+                مشاهده
+                <i class="bi bi-chevron-left"></i>
+              </a>
+            </div>
+
+          </section>
+
+          <!-- دسترسی سریع -->
+          <section class="quick-actions">
+
+            <a href="#" class="action-card">
+              <i class="bi bi-shop"></i>
+              <h3>مشاهده پروفایل عمومی</h3>
+              <p>نمایش صفحه شما در ساخت‌دان</p>
+              <i class="bi bi-box-arrow-up-right action-link-icon"></i>
+            </a>
+
+            <a href="#" class="action-card">
+              <i class="bi bi-pencil"></i>
+              <h3>ویرایش پروفایل</h3>
+              <p>اطلاعات، محصولات و مدارک</p>
+            </a>
+
+            <a href="#" class="action-card">
+              <i class="bi bi-bar-chart"></i>
+              <h3>گزارش عملکرد</h3>
+              <p>بازدید، استعلام و پاسخ‌ها</p>
+            </a>
+
+          </section>
+
+          <!-- فضای پایین صفحه -->
+          <div class="bottom-decoration"></div>
+
+        </main>
+
+        <!-- سایدبار سمت راست -->
+        <aside class="sidebar">
+
+          <div class="sidebar-menu">
+
+            <a href="#" class="sidebar-link active">
+              <i class="bi bi-house-door"></i>
+              <span>داشبورد</span>
+            </a>
+
+            <a href="#" class="sidebar-link">
+              <i class="bi bi-envelope"></i>
+              <span>استعلام‌های دریافتی</span>
+              <span class="menu-count">۲۱</span>
+            </a>
+
+            <a href="#" class="sidebar-link">
+              <i class="bi bi-layers"></i>
+              <span>پروفایل مجموعه</span>
+            </a>
+
+            <a href="#" class="sidebar-link">
+              <i class="bi bi-bar-chart-line"></i>
+              <span>گزارش عملکرد</span>
+            </a>
+
+            <a href="#" class="sidebar-link">
+              <i class="bi bi-gear"></i>
+              <span>تنظیمات حساب</span>
+            </a>
+
+            <div class="sidebar-divider"></div>
+
+            <a href="#" class="sidebar-link logout-link">
+              <i class="bi bi-box-arrow-right"></i>
+              <span>خروج</span>
+            </a>
+
+          </div>
+
+          <div class="sidebar-waves">
+            <div class="sidebar-wave wave-one"></div>
+            <div class="sidebar-wave wave-two"></div>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

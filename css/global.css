@@ -1,0 +1,48 @@
+/* تنظیمات پایه سایت */
+
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap");
+
+:root {
+  --primary-color: #3b174d;
+  --secondary-color: #6b3b80;
+  --dark-color: #222222;
+  --text-color: #555555;
+  --light-color: #ffffff;
+  --gold: #f5c400;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Vazirmatn", sans-serif;
+  direction: rtl;
+  background: #ffffff;
+  color: var(--dark-color);
+  overflow-x: hidden;
+  position: relative;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+}
