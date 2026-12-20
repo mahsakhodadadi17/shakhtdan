@@ -1,0 +1,531 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #f5f2ff;
+    direction: rtl;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* صفحه اصلی */
+
+.verify-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+
+/* کارت اصلی */
+
+.verify-card {
+    width: 100%;
+    max-width: 990px;
+    min-height: 520px;
+    background: #fff;
+    border-radius: 22px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 37% 63%;
+    direction: ltr;
+    border: 1px solid #dedbe5;
+    box-shadow: 0 10px 40px rgba(50, 20, 70, 0.06);
+}
+
+
+/* پنل برندینگ */
+
+.brand-panel {
+    background: #4b0870;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    direction: rtl;
+    padding: 40px 25px;
+}
+
+.brand-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    width: 100%;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row-reverse;
+    gap: 12px;
+    margin-bottom: 38px;
+}
+
+.logo-text {
+    text-align: center;
+}
+
+.logo-title {
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+.logo-title span {
+    color: #f9ae00;
+}
+
+.logo-english {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-top: 3px;
+    direction: ltr;
+}
+
+.logo-icon {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+}
+
+.logo-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.brand-description {
+    font-size: 25px;
+    line-height: 1.8;
+    font-weight: 800;
+}
+
+.brand-line {
+    width: 85px;
+    height: 6px;
+    border-radius: 10px;
+    background: #f9ae00;
+    margin: 18px auto 0;
+}
+
+
+/* موج پایین پنل */
+
+.brand-waves {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    opacity: 0.35;
+}
+
+.wave {
+    position: absolute;
+    width: 150%;
+    height: 100px;
+    border-radius: 50% 50% 0 0;
+}
+
+.wave-one {
+    background: #7625a0;
+    bottom: -55px;
+    left: -20%;
+    transform: rotate(-8deg);
+}
+
+.wave-two {
+    background: #8128a9;
+    bottom: -75px;
+    left: -35%;
+    transform: rotate(12deg);
+}
+
+
+/* پنل فرم */
+
+.form-panel {
+    background: #fff;
+    direction: rtl;
+    display: flex;
+    align-items: stretch;
+    padding: 25px 32px;
+}
+
+.form-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* لینک بازگشت */
+
+.back-link {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 22px;
+}
+
+.back-link a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #37104e;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.back-link a:hover {
+    color: #f0a900;
+}
+
+
+/* عنوان تأیید */
+
+.verify-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 38px;
+}
+
+.verify-icon {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 0;
+    color: #4b0870;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    position: relative;
+}
+
+.verify-icon::after {
+    content: '•••';
+    position: absolute;
+    top: 3px;
+    right: -1px;
+    background: #f9ae00;
+    color: #4b0870;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 2px 4px;
+    letter-spacing: 1px;
+}
+
+/* مثلث پایینِ سمت چپ حباب */
+.verify-icon::before {
+    content: '';
+    position: absolute;
+    top: 23px;
+    right: 10px;
+    width: 0;
+    height: 0;
+    border-top: 7px solid #f9ae00;
+    border-right: 7px solid transparent;
+}
+
+.verify-header h1 {
+    font-size: 25px;
+    font-weight: 900;
+    color: #390b53;
+    margin-bottom: 6px;
+}
+
+.verify-header p {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+}
+
+
+/* عنوان کد */
+
+.otp-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.otp-title span {
+    font-size: 18px;
+    font-weight: 800;
+    color: #3d1055;
+    white-space: nowrap;
+}
+
+.otp-title span i {
+    font-size: 21px;
+    vertical-align: middle;
+}
+
+.otp-title p {
+    font-size: 13px;
+    color: #888;
+    margin: 0;
+}
+
+.otp-title strong {
+    color: #555;
+    direction: ltr;
+    display: inline-block;
+}
+
+
+/* خانه‌های کد */
+
+.otp-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.otp-input {
+    width: 82px;
+    height: 60px;
+    border: 1.5px solid #d8d8d8;
+    border-radius: 15px;
+    outline: none;
+    text-align: center;
+    font-family: 'Vazirmatn', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #4b0870;
+    background: #fff;
+    transition: 0.2s;
+}
+
+.otp-input:focus {
+    border-color: #4b0870;
+    box-shadow: 0 0 0 3px rgba(75, 8, 112, 0.08);
+}
+
+
+/* ارسال مجدد */
+
+.resend-section {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: #888;
+}
+
+.resend-section strong {
+    color: #666;
+    direction: ltr;
+    display: inline-block;
+}
+
+#resendBtn {
+    border: none;
+    background: transparent;
+    color: #4b0870;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#resendBtn:disabled {
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+
+/* پیام خطا */
+
+.error-message {
+    color: #dc3545;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+/* دکمه تأیید */
+
+.btn-verify {
+    width: 100%;
+    height: 54px;
+    border: none;
+    border-radius: 15px;
+    background: #f9ae00;
+    color: #351047;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    transition: 0.2s;
+}
+
+.btn-verify:hover {
+    background: #e9a100;
+    transform: translateY(-2px);
+}
+
+
+/* ویرایش شماره */
+
+.edit-phone {
+    height: 50px;
+    border: 1.5px solid #4b0870;
+    border-radius: 14px;
+    color: #4b0870;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+.edit-phone:hover {
+    background: #f8f2fc;
+}
+
+
+/* بازگشت به خانه */
+
+.home-link {
+    border-top: 1px solid #e6e6e6;
+    margin-top: 20px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.home-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #42105b;
+}
+
+.home-link a i {
+    font-size: 22px;
+}
+
+
+/* ریسپانسیو */
+
+@media (max-width: 768px) {
+
+    .verify-page {
+        padding: 20px 12px;
+    }
+
+    .verify-card {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+    }
+
+    .brand-panel {
+        min-height: 210px;
+        padding: 25px 15px;
+    }
+
+    .brand-logo {
+        margin-bottom: 15px;
+    }
+
+    .logo-title {
+        font-size: 30px;
+    }
+
+    .logo-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .brand-description {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .brand-line {
+        margin-top: 10px;
+        height: 4px;
+    }
+
+    .brand-waves {
+        height: 70px;
+    }
+
+    .form-panel {
+        padding: 25px 18px;
+    }
+
+    .verify-header {
+        margin-bottom: 28px;
+    }
+
+    .verify-header h1 {
+        font-size: 21px;
+    }
+
+    .otp-title {
+        flex-wrap: wrap;
+    }
+
+    .otp-inputs {
+        gap: 7px;
+    }
+
+    .otp-input {
+        width: 20%;
+        max-width: 65px;
+        height: 55px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .otp-inputs {
+        gap: 5px;
+    }
+
+    .otp-input {
+        height: 48px;
+        font-size: 20px;
+        border-radius: 10px;
+    }
+
+    .verify-header h1 {
+        font-size: 19px;
+    }
+
+    .otp-title p {
+        font-size: 12px;
+    }
+
+}

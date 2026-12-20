@@ -1,0 +1,986 @@
+/* =========================
+   تنظیمات عمومی
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #f5f2ff;
+    direction: rtl;
+    color: #281032;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================
+   ساختار اصلی
+========================= */
+
+.dashboard-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    direction: rtl;
+}
+
+
+/* =========================
+   هدر تمام عرض
+========================= */
+
+.top-header {
+    width: 100%;
+    height: 115px;
+    flex-shrink: 0;
+    background: rgba(255, 253, 253, 0.882);
+    border-bottom: 1px solid #eae6f0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 28px;
+    direction: rtl;
+    gap: 25px;
+}
+
+.user-info {
+    order: 4;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.user-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #e9e1f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4b0870;
+    font-size: 27px;
+    flex-shrink: 0;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.user-details strong {
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.user-details span {
+    font-size: 14px;
+    color: #777;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-divider {
+    order: 3;
+    width: 1px;
+    height: 50px;
+    background: #d7d1df;
+    flex-shrink: 0;
+}
+
+.header-actions {
+    order: 2;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.header-icon {
+    border: none;
+    background: transparent;
+    font-size: 29px;
+    color: #4b0870;
+    position: relative;
+    cursor: pointer;
+}
+
+.notification-dot {
+    position: absolute;
+    top: -3px;
+    right: -5px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #f9ae00;
+}
+
+.brand {
+    order: 1;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.brand-text h2 {
+    font-size: 34px;
+    font-weight: 900;
+    color: #4b0870;
+    margin: 0;
+}
+
+.brand-text span {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 800;
+    text-align: center;
+    direction: ltr;
+}
+
+.brand-symbol {
+    width: 62px;
+    height: 62px;
+}
+
+.brand-symbol svg {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* =========================
+   بدنه داشبورد
+========================= */
+
+.dashboard-body {
+    display: flex;
+    flex: 1;
+    width: 100%;
+    direction: rtl;
+    align-items: stretch;
+    min-height: calc(100vh - 115px);
+}
+
+
+/* =========================
+   محتوای اصلی
+========================= */
+
+.main-content {
+    order: 2;
+    flex: 1;
+    min-width: 0;
+    min-height: calc(100vh - 115px);
+    position: relative;
+    overflow: hidden;
+    background: #f7f5ff;
+    padding-bottom: 45px;
+}
+
+
+/* =========================
+   عنوان داشبورد
+========================= */
+
+.dashboard-heading {
+    display: flex;
+    justify-content: flex-start;
+    padding: 35px 40px 30px;
+}
+
+.dashboard-heading h1 {
+    font-size: 30px;
+    font-weight: 900;
+    color: #4b0870;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.dashboard-heading h1 i {
+    font-size: 38px;
+}
+
+.dashboard-heading p {
+    font-size: 17px;
+    color: #777;
+    margin-top: 12px;
+}
+
+
+/* =========================
+   کارت های آمار
+========================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    padding: 0 28px;
+}
+
+.stat-card {
+    min-height: 155px;
+    border-radius: 25px;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 18px 10px;
+    min-width: 0;
+}
+
+.stat-purple {
+    background: #f0e8fa;
+}
+
+.stat-yellow {
+    background: #fff7e6;
+}
+
+.stat-lavender {
+    background: #f0eafa;
+}
+
+.stat-green {
+    background: #eaf8f1;
+}
+
+.stat-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    background: rgba(255, 255, 255, 0.45);
+    color: #4b0870;
+    flex-shrink: 0;
+}
+
+.stat-yellow .stat-icon {
+    color: #d18a00;
+}
+
+.stat-green .stat-icon {
+    color: #16965c;
+}
+
+.stat-info {
+    text-align: center;
+}
+
+.stat-info h3 {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 7px;
+}
+
+.stat-info p {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.stat-info small {
+    color: #888;
+    font-size: 12px;
+}
+
+
+/* =========================
+   کارت استعلام ها
+========================= */
+
+.inquiries-card {
+    background: #fff;
+    border-radius: 25px;
+    margin: 35px 18px;
+    padding: 25px 28px;
+    box-shadow: 0 8px 25px rgba(50, 20, 70, 0.06);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #eee;
+    gap: 12px;
+}
+
+.section-header h2 {
+    font-size: 23px;
+    font-weight: 900;
+    color: #4b0870;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+}
+
+.section-header h2 i {
+    font-size: 32px;
+}
+
+.section-header a {
+    font-size: 14px;
+    font-weight: 800;
+    color: #4b0870;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+
+/* =========================
+   ردیف استعلام
+========================= */
+
+.inquiry-item {
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.inquiry-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.product-image {
+    width: 88px;
+    height: 82px;
+    border-radius: 14px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    color: #777;
+    background: #eee;
+}
+
+.product-cement {
+    background: #eee8df;
+}
+
+.product-steel {
+    background: #e6e8ec;
+}
+
+.product-tile {
+    background: #efedf4;
+}
+
+.inquiry-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.inquiry-info h3 {
+    font-size: 18px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.inquiry-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #888;
+    font-size: 13px;
+}
+
+.inquiry-meta span:not(:last-child)::after {
+    content: "|";
+    margin-right: 12px;
+    color: #bbb;
+}
+
+.status-badge {
+    border-radius: 30px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-new {
+    background: #f2eaf8;
+    color: #4b0870;
+}
+
+.status-new i {
+    color: #f9ae00;
+    font-size: 10px;
+    margin-left: 5px;
+}
+
+.status-pending {
+    background: #f1eafa;
+    color: #673c83;
+}
+
+.status-answered {
+    background: #e3f7e9;
+    color: #239653;
+}
+
+.inquiry-button {
+    min-width: 150px;
+    padding: 12px 15px;
+    border-radius: 13px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 800;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.2s;
+    flex-shrink: 0;
+}
+
+.primary-button {
+    background: #f9ae00;
+    color: #351047;
+}
+
+.primary-button:hover {
+    background: #e9a100;
+    color: #351047;
+}
+
+.outline-button {
+    border: 1.5px solid #4b0870;
+    color: #4b0870;
+}
+
+.outline-button:hover {
+    background: #4b0870;
+    color: #fff;
+}
+
+
+/* =========================
+   دسترسی سریع
+========================= */
+
+.quick-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    padding: 0 18px;
+}
+
+.action-card {
+    min-height: 195px;
+    border-radius: 24px;
+    background: #fff;
+    border: 1px solid #eee;
+    box-shadow: 0 7px 20px rgba(50, 20, 70, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 10px;
+    text-align: center;
+    position: relative;
+    transition: 0.2s;
+}
+
+.action-card:hover {
+    transform: translateY(-4px);
+    background: #f5eafa;
+}
+
+.action-card > i:first-child {
+    font-size: 42px;
+    color: #4b0870;
+    margin-bottom: 12px;
+}
+
+.action-card h3 {
+    font-size: 17px;
+    font-weight: 900;
+    color: #491e5c;
+    margin-bottom: 10px;
+}
+
+.action-card p {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+}
+
+.action-link-icon {
+    position: absolute;
+    top: 17px;
+    right: 17px;
+    font-size: 21px;
+    color: #4b0870;
+}
+
+
+/* =========================
+   تزئین پایین صفحه
+========================= */
+
+.bottom-decoration {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 20%;
+    height: 30px;
+    background: linear-gradient(
+        to bottom,
+        #f9ae00 0%,
+        #f9ae00 50%,
+        #4b0870 50%,
+        #4b0870 100%
+    );
+    clip-path: polygon(0 100%, 0 0, 100% 100%);
+}
+
+
+/* =========================
+   سایدبار سمت راست
+========================= */
+
+.sidebar {
+    order: 1;
+    width: 277px;
+    min-height: calc(100vh - 115px);
+    background: #4b0870;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+    border-radius: 0 0 0 30px;
+}
+
+.sidebar-menu {
+    position: relative;
+    z-index: 2;
+    padding: 75px 22px 30px;
+}
+
+.sidebar-link {
+    min-height: 62px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 15px;
+    border-radius: 13px;
+    margin-bottom: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.2s;
+    position: relative;
+}
+
+.sidebar-link i {
+    font-size: 26px;
+}
+
+.sidebar-link:hover {
+    background: rgba(255, 255, 255, 0.13);
+    color: #fff;
+}
+
+.sidebar-link.active {
+    background: #f3e7fb;
+    color: #4b0870;
+    font-weight: 900;
+}
+
+.menu-count {
+    margin-right: auto;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #f9ae00;
+    color: #4b0870;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 900;
+    flex-shrink: 0;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.25);
+    margin: 25px 0;
+}
+
+.logout-link {
+    margin-top: 10px;
+}
+
+
+/* =========================
+   موج پایین سایدبار
+========================= */
+
+.sidebar-waves {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+    opacity: 0.45;
+}
+
+.sidebar-wave {
+    position: absolute;
+    width: 150%;
+    height: 120px;
+    border-radius: 50% 50% 0 0;
+}
+
+.wave-one {
+    background: #78269c;
+    bottom: -65px;
+    left: -20%;
+    transform: rotate(-15deg);
+}
+
+.wave-two {
+    background: #8d36af;
+    bottom: -90px;
+    left: -45%;
+    transform: rotate(12deg);
+}
+
+
+/* =========================
+   تبلت و لپ تاپ کوچک
+========================= */
+
+@media (max-width: 1200px) {
+
+    .sidebar {
+        width: 240px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .inquiry-item {
+        flex-wrap: wrap;
+    }
+
+    .inquiry-info {
+        flex-basis: calc(100% - 110px);
+    }
+
+    .inquiry-button {
+        margin-right: auto;
+    }
+
+}
+
+
+/* =========================
+   موبایل
+========================= */
+
+@media (max-width: 768px) {
+
+    .dashboard-body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        border-radius: 0;
+        overflow: visible;
+    }
+
+    .sidebar-menu {
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        overflow-x: auto;
+        gap: 7px;
+    }
+
+    .sidebar-link {
+        flex-shrink: 0;
+        margin: 0;
+        min-height: 48px;
+        padding: 8px 12px;
+        font-size: 13px;
+        gap: 7px;
+    }
+
+    .sidebar-link i {
+        font-size: 19px;
+    }
+
+    .sidebar-divider,
+    .sidebar-waves {
+        display: none;
+    }
+
+    .main-content {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .top-header {
+        height: 85px;
+        padding: 0 15px;
+        gap: 12px;
+    }
+
+    .user-avatar {
+        width: 43px;
+        height: 43px;
+        font-size: 20px;
+    }
+
+    .user-details strong {
+        font-size: 12px;
+    }
+
+    .user-details span {
+        font-size: 11px;
+    }
+
+    .header-divider {
+        height: 35px;
+    }
+
+    .header-actions {
+        gap: 12px;
+    }
+
+    .header-icon {
+        font-size: 22px;
+    }
+
+    .brand {
+        gap: 5px;
+    }
+
+    .brand-text h2 {
+        font-size: 22px;
+    }
+
+    .brand-text span {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .brand-symbol {
+        width: 42px;
+        height: 42px;
+    }
+
+    .dashboard-heading {
+        padding: 25px 18px;
+    }
+
+    .dashboard-heading h1 {
+        font-size: 21px;
+    }
+
+    .dashboard-heading h1 i {
+        font-size: 27px;
+    }
+
+    .dashboard-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .stats-grid {
+        padding: 0 12px;
+        gap: 9px;
+    }
+
+    .stat-card {
+        min-height: 120px;
+        border-radius: 17px;
+        gap: 8px;
+    }
+
+    .stat-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+
+    .stat-info h3 {
+        font-size: 23px;
+    }
+
+    .stat-info p {
+        font-size: 12px;
+    }
+
+    .inquiries-card {
+        margin: 22px 10px;
+        padding: 18px 14px;
+    }
+
+    .section-header {
+        gap: 10px;
+    }
+
+    .section-header h2 {
+        font-size: 16px;
+    }
+
+    .section-header h2 i {
+        font-size: 22px;
+    }
+
+    .section-header a {
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .inquiry-item {
+        gap: 10px;
+        padding: 18px 0;
+    }
+
+    .product-image {
+        width: 65px;
+        height: 65px;
+        font-size: 27px;
+    }
+
+    .inquiry-info {
+        flex-basis: calc(100% - 80px);
+    }
+
+    .inquiry-info h3 {
+        font-size: 15px;
+        margin-bottom: 9px;
+    }
+
+    .inquiry-meta {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .inquiry-meta span:not(:last-child)::after {
+        margin-right: 6px;
+    }
+
+    .status-badge {
+        font-size: 11px;
+        padding: 7px 10px;
+    }
+
+    .inquiry-button {
+        min-width: 115px;
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .quick-actions {
+        grid-template-columns: 1fr;
+        padding: 0 12px;
+    }
+
+    .action-card {
+        min-height: 150px;
+    }
+
+}
+
+
+/* =========================
+   موبایل کوچک
+========================= */
+
+@media (max-width: 400px) {
+
+    .top-header {
+        gap: 7px;
+        padding: 0 9px;
+    }
+
+    .user-info {
+        gap: 6px;
+    }
+
+    .user-avatar {
+        width: 35px;
+        height: 35px;
+        font-size: 17px;
+    }
+
+    .user-details strong {
+        font-size: 10px;
+    }
+
+    .user-details span {
+        font-size: 10px;
+    }
+
+    .header-actions {
+        gap: 7px;
+    }
+
+    .header-icon {
+        font-size: 19px;
+    }
+
+    .brand-text h2 {
+        font-size: 19px;
+    }
+
+    .brand-symbol {
+        width: 35px;
+        height: 35px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .stat-card {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .stat-info h3 {
+        font-size: 21px;
+        margin-bottom: 3px;
+    }
+
+}
